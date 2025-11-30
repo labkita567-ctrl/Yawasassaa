@@ -36,7 +36,7 @@
     
     // Make AJAX call to the API
     $.ajax({
-      url: '/api/validasi',
+      url: 'http://localhost:3000/api/validasi',
       type: 'GET',
       data: {
         id: gameId,
